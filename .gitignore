@@ -1,0 +1,15 @@
+# Ambiente de build
+.venv-build/
+build/
+dist/
+__pycache__/
+*.py[cod]
+
+# Dependências e artefatos gerados pelo build.ps1
+vendor/
+installer_output/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

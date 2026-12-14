@@ -1,0 +1,53 @@
+﻿AVISOS DE SOFTWARE DE TERCEIROS - LAKESIS
+
+O Lakesis inclui e/ou utiliza os componentes abaixo. Eles NÃO são de autoria de Phelipe
+Ribeiro e permanecem sob suas respectivas licenças.
+
+------------------------------------------------------------------------------
+1. FFmpeg (ffmpeg.exe e ffprobe.exe)
+------------------------------------------------------------------------------
+Projeto: https://ffmpeg.org  |  FFmpeg é marca de Fabrice Bellard, criador do projeto.
+
+O FFmpeg incluído é um build que habilita componentes GPL (inclui a biblioteca x264 para
+codificação H.264) e, portanto, é distribuído sob a GNU General Public License,
+versão 3 (GPLv3). O texto completo da licença está em:
+    licenses\FFMPEG_LICENSE_GPLv3.txt
+A versão e a configuração exatas do build estão em:
+    licenses\FFMPEG_BUILD_INFO.txt
+
+O Lakesis executa o FFmpeg como programa separado (linha de comando); ele não é
+vinculado ao código do Lakesis. Os termos do item 2 de LICENSE_LAKESIS.txt (proibição de
+venda) valem apenas para o Lakesis e NÃO alteram a licença do FFmpeg.
+
+CÓDIGO-FONTE (GPLv3): o código-fonte correspondente ao FFmpeg distribuído pode ser obtido em
+    https://ffmpeg.org/download.html  (versão indicada em FFMPEG_BUILD_INFO.txt)
+    https://github.com/FFmpeg/FFmpeg
+Os scripts usados para compilar o binário distribuído estão em
+    https://github.com/BtbN/FFmpeg-Builds
+Oferta escrita: por no mínimo 3 anos a contar da distribuição, o responsável pela
+distribuição fornecerá, mediante solicitação, cópia do código-fonte correspondente
+ao FFmpeg incluído. Contato: phelipesilva@mpto.mp.br.
+
+O FFmpeg não oferece garantia (vide GPLv3, seções 15 a 17).
+
+------------------------------------------------------------------------------
+2. x264 (embutido no FFmpeg)
+------------------------------------------------------------------------------
+Copyright (c) VideoLAN e colaboradores. GNU GPL v2 ou posterior. https://www.videolan.org/developers/x264.html
+
+------------------------------------------------------------------------------
+3. Python e Tcl/Tk
+------------------------------------------------------------------------------
+Python: Python Software Foundation License. https://docs.python.org/3/license.html
+Tcl/Tk: licença BSD-style. https://www.tcl.tk/software/tcltk/license.html
+
+------------------------------------------------------------------------------
+4. CustomTkinter
+------------------------------------------------------------------------------
+Copyright (c) Tom Schimansky. Licença MIT. https://github.com/TomSchimansky/CustomTkinter
+
+------------------------------------------------------------------------------
+5. PyInstaller (bootloader do executável)
+------------------------------------------------------------------------------
+GPLv2+ com exceção que permite distribuir executáveis gerados sob qualquer licença.
+https://pyinstaller.org

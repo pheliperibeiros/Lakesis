@@ -1,0 +1,29 @@
+﻿LAKESIS - CORTADOR DE VÍDEOS
+Termos de uso
+
+Desenvolvido por Phelipe Ribeiro | Solução Institucional sem fins Lucrativos.
+Proibida a venda e comercialização.
+
+Copyright (c) 2026 Phelipe Ribeiro. Todos os direitos reservados.
+
+1. USO. É permitido instalar e usar o Lakesis, gratuitamente, para fins institucionais
+   e não comerciais, inclusive em órgãos públicos.
+
+2. PROIBIÇÃO DE VENDA E COMERCIALIZAÇÃO. É proibido vender, alugar, licenciar
+   onerosamente ou de qualquer forma comercializar o Lakesis, isoladamente ou em
+   conjunto com outros produtos ou serviços, bem como cobrar por sua distribuição,
+   instalação ou suporte.
+
+3. REDISTRIBUIÇÃO. A redistribuição gratuita é permitida desde que o instalador seja
+   mantido íntegro, com estes termos, os créditos do autor e os avisos de terceiros
+   (pasta "licenses").
+
+4. ESCOPO. Estes termos aplicam-se somente ao código e aos materiais do Lakesis.
+   Os componentes de terceiros distribuídos junto (em especial o FFmpeg) continuam
+   regidos por suas próprias licenças, descritas em THIRD_PARTY_NOTICES.txt, e nada
+   aqui restringe os direitos que essas licenças concedem.
+
+5. SEM GARANTIA. O software é fornecido "no estado em que se encontra", sem garantia de
+   qualquer tipo. O usuário deve conferir as partes geradas (tamanho, integridade e
+   conteúdo) antes da juntada aos autos. O autor não responde por perdas ou danos
+   decorrentes do uso.
